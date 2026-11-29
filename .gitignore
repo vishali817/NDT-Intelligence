@@ -1,0 +1,44 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local vector database
+chroma_db/
+
+# IDE and editor files
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Test and runtime artifacts
+.pytest_cache/
+.mypy_cache/
+.streamlit/secrets.toml
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Generated evaluation output (keep the test questions)
+# Uncomment the next line if you do not want to upload evaluation results
+# evaluation/results.csv
+
+# Uploaded PDF documents
+data/documents/*.pdf

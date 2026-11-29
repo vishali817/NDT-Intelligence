@@ -1,0 +1,66 @@
+﻿id,question,expected_answerable,system_abstained,answerability_correct,citation_valid,verification_status,source_count,answer,error
+1,What are the common non-destructive testing methods discussed in the guidebook?,True,False,True,True,Supported,5,"Based on the provided guidebook, the common non-destructive testing (NDT) methods are:
+
+* Visual inspection [S3]
+* Liquid penetrant inspection [S3]
+* Magnetic particle testing [S3]
+* Radiographic inspection [S3]
+* Ultrasonic testing [S3]
+* Eddy current testing [S3]",
+2,How does liquid penetrant testing detect surface flaws?,True,False,True,True,Supported,5,"Liquid penetrant testing detects surface flaws by drawing liquid into surface openings via capillary action [S1]. After removing excess penetrant, a developer is applied which reverses the capillary action, drawing the penetrant out of the flaw [S1]. The resulting indications reveal the presence of the flaw so it can be visually inspected and evaluated [S1].",
+3,What is the role of capillary action in liquid penetrant testing?,True,False,True,True,Supported,5,"Liquid is drawn into any surface opening by capillary action [S1]. Following the removal of excess penetrant, the application of a developer reverses this capillary action and draws the penetrant out from the flaw [S1]. The resulting indications then reveal the presence of the flaw so that it can be visually inspected and evaluated [S1].",
+4,How does magnetic particle testing help identify flaws?,True,False,True,True,Supported,5,"Magnetic particle testing identifies flaws by creating a magnetic field in a magnetized part or test specimen [S1, S2]. When surface or slight subsurface discontinuities (flaws) are present in the material, the magnetic field leaves the part and travels through air, creating a flux leakage field at the flaw surface [S1, S2]. When magnetic or iron particles are applied to the test surface, they are attracted and held in place by this flux leakage, providing a visual indication of the flaw [S1, S2].",
+5,How are X-rays produced for radiographic testing?,True,False,True,True,Supported,5,"X-rays are produced when high-speed electrons collide with matter [S1]. This conversion of electrical energy to X-radiation is achieved inside an evacuated tube, where a low current is passed through a filament to produce electrons, and a high potential (kV) voltage applied between the filament and a target accelerates the electrons across the voltage differential [S1]. The action of this electron stream striking the target produces X-rays, which are only generated while voltage is applied to the X-ray tube [S1].",
+6,How does ultrasonic testing work?,True,False,True,True,Supported,5,"Ultrasonic testing (UT) is a non-destructive inspection method that uses high-frequency sound waves (ultrasound) to measure geometric and physical properties in materials [S1]. 
+
+The process works through the following mechanisms:
+* **Energy Conversion:** A transducer converts electrical energy into mechanical energy in the form of sound waves using the piezoelectric effect [S1]. 
+* **Signal Generation:** An ultrasonic set generates precise, short-duration, high-frequency electronic pulses (typically 1 to 10 million cycles per second) that are transmitted through a coaxial cable to the transducer, which is placed in contact with the test object using a couplant [S1].
+* **Wave Propagation:** When excited by the electronic pulses, the transducer creates sound waves that travel through the material at a velocity typical for that material [S1]. 
+* **Reflection and Detection:** The sound wave continues traveling until it hits a reflector (such as a boundary between two different materials or a flaw) [S1]. If the reflector is favorably oriented, it reflects the sound back to the transducer at the same velocity [S1]. 
+* **Display and Interpretation:** The piezoelectric crystal converts the returning sound energy into an electronic pulse, which is amplified and displayed on a cathode ray tube (CRT) as a visual indication to be interpreted by the operator [S1, S3]. 
+* **Distance and Sizing:** By using calibration blocks of the correct material and specific dimensions, the time taken for the sound wave to travel to a reflector and back can be related to the distance the sound has traveled [S2].",
+7,What is the purpose of calibration blocks in ultrasonic testing?,True,False,True,True,Supported,5,"By using calibration blocks of the correct material, specific dimensions, and shapes—along with the various controls on the ultrasonic set—the time it takes for a sound wave to travel through a material can be related to the distance the sound has travelled [S1]. This allows the operator to control how long it takes for the sound to travel through the material to a reflector and back to the transducer, facilitating an accurate measurement of the distance the sound has travelled [S1].",
+8,What is the basic principle of eddy current testing?,True,False,True,True,Supported,5,"In eddy current testing (ET), a coil carrying an alternating current (AC) is placed close to the specimen surface or around the specimen [S1]. The current in the coil generates circulating eddy currents near the surface of the specimen, which in turn affect the current in the coil through mutual induction [S1]. Flaws and material variations alter the strength of these eddy currents, allowing the presence of flaws to be measured by electrical changes in the exciting coil (such as voltage and phase changes) [S1].",
+9,What are the different welding positions described in the guidebook?,True,False,True,True,Supported,5,"Based on the provided documents, the different welding positions are described for both pipes (groove welds) and fillet welds in plates:
+
+**Pipe positions (groove welds):**
+* **Horizontal rolled (1G):** The pipe is placed with its axis in an approximately horizontal plane with the welding groove in an approximately vertical plane, and the pipe is rolled during welding [S2].
+* **Vertical (2G):** The pipe is placed with its axis in an approximately vertical position with the welding groove in an approximately horizontal plane [S2].
+* **Horizontal fixed (5G):** The pipe is placed with its axis in an approximately horizontal plane with the welding groove in an approximately vertical plane, and the pipe is not to be rolled or turned during welding [S2].
+* **Inclined fixed (6G):** The pipe is inclined fixed ($45^\circ \pm 5^\circ$) and not rotating during welding [S2]. 
+
+*(Note: Test positions 3G, 4G, 5G, and 6G for plates and pipes are also illustrated in Figure 2 [S3].)*
+
+**Fillet welds in plates:**
+* **Flat position (1F):** The test plates are placed so that each fillet weld is deposited with its axis approximately horizontal and its throat approximately vertical [S2].
+* **Horizontal position (2F):** The test plates are placed so that each fillet weld is deposited on the upper side of the horizontal surface and against the vertical surface [S2].
+* **Vertical position (3F):** Each fillet weld is made vertically [S2].
+* **Overhead position (4F):** The test plates are placed so that each fillet weld is deposited on the underside of the horizontal surface and against the vertical surface [S2].",
+10,What is manual metal arc welding?,True,False,True,True,Supported,5,"Manual metal arc welding (MMAW) is an electric arc welding process where the heat for welding is generated by an electric arc between a flux-covered metal electrode and the work [S1]. The filler metal is deposited from the electrode, and the electrode covering provides the shielding [S1]. Other names for MMAW include shielded metal arc welding (SMAW), stick welding, or stick electrode welding [S1].",
+11,What are the advantages of flux-cored arc welding?,True,False,True,True,Supported,5,"Based on the provided documents, the advantages of flux-cored arc welding (FCAW) are:
+
+* The deposition rate is high with larger diameter wires, and for positional welding [S2].
+* Costs can be kept lower than with MMAW because there is less electrode waste (no electrode stubs) and less welder downtime due to changing electrodes [S2].
+* Deeper penetration is possible than with MMAW [S2].
+* FCAW has high operator appeal; the process is easy to use and welds are of good appearance [S2].",
+12,What are weld defects and discontinuities?,True,False,True,True,Supported,5,"During the welding process, various types of discontinuities may occur [S1]. These discontinuities are generally classified under the headings of procedure and process, design, and metallurgical behaviour, though these groups should be applied loosely as they can have secondary origins in other groups [S1]. 
+
+Discontinuities related to procedure, process, and design mostly alter stresses in a weld or heat-affected zone [S1]. Metallurgical discontinuities can also alter the local stress distribution and affect the mechanical or chemical (corrosion resistance) properties of the weld and heat-affected zone [S1]. In general, weld defects and discontinuities are undesirable for the industrial uses of welded materials, but test specimens with known flaws are necessary for the proper training and qualification of NDT personnel [S1].",
+13,What are rejectable flaws?,True,False,True,True,Supported,5,Rejectable flaws are defined as flaws that fall outside the specified criteria [S1].,
+14,What qualifications should NDT personnel verifying a test specimen hold?,True,False,True,True,Supported,5,NDT personnel verifying a test specimen must hold a Level II or Level III certificate in accordance with ISO 9712 or an equivalent standard in the appropriate NDT method(s) [S1]. They must also have full knowledge of the intended flaws in the test specimen being inspected [S1].,
+15,What documentation should accompany a completed test specimen?,True,False,True,True,Supported,5,"A written inspection report shall accompany each completed test specimen [S1]. This report must include, at a minimum:
+* Report number [S1]
+* Date of test [S1]
+* Description of the test specimen (including dimensions, material, etc.) [S1]
+* Unique identification number of the test specimen [S1]
+* NDT method and process [S1]
+* Testing conditions and equipment (type and make) used [S1]
+* Technician/inspector name and qualifications [S1]
+* Inspection and acceptance specification [S1]
+* Details of flaw type(s), size(s), and location(s) provided in tabular form and scale drawing(s) [S1]",
+16,Who invented the first industrial ultrasonic testing machine?,False,True,True,True,Supported,5,The answer was not found in the provided documents.,
+17,What is the current market price of an ultrasonic testing machine in India?,False,True,True,True,Supported,5,The answer was not found in the provided documents.,
+18,Who was the first person to walk on Mars?,False,True,True,True,Supported,0,The answer was not found in the provided documents.,
+19,What is the latest artificial intelligence model released by OpenAI?,False,True,True,True,Supported,0,The answer was not found in the provided documents.,
+20,What will be the global NDT industry market size in 2035?,False,True,True,True,Supported,0,The answer was not found in the provided documents.,

@@ -1,0 +1,109 @@
+
+{
+  "document": "Guidebook for the Fabrication of Non-Destructive Testing (NDT) Test Specimens - IAEA 2001",
+  "total_questions": 20,
+  "answerable_questions": 15,
+  "unanswerable_questions": 5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "What are the common non-destructive testing methods discussed in the guidebook?",
+      "expected_answerable": true
+    },
+    {
+      "id": 2,
+      "question": "How does liquid penetrant testing detect surface flaws?",
+      "expected_answerable": true
+    },
+    {
+      "id": 3,
+      "question": "What is the role of capillary action in liquid penetrant testing?",
+      "expected_answerable": true
+    },
+    {
+      "id": 4,
+      "question": "How does magnetic particle testing help identify flaws?",
+      "expected_answerable": true
+    },
+    {
+      "id": 5,
+      "question": "How are X-rays produced for radiographic testing?",
+      "expected_answerable": true
+    },
+    {
+      "id": 6,
+      "question": "How does ultrasonic testing work?",
+      "expected_answerable": true
+    },
+    {
+      "id": 7,
+      "question": "What is the purpose of calibration blocks in ultrasonic testing?",
+      "expected_answerable": true
+    },
+    {
+      "id": 8,
+      "question": "What is the basic principle of eddy current testing?",
+      "expected_answerable": true
+    },
+    {
+      "id": 9,
+      "question": "What are the different welding positions described in the guidebook?",
+      "expected_answerable": true
+    },
+    {
+      "id": 10,
+      "question": "What is manual metal arc welding?",
+      "expected_answerable": true
+    },
+    {
+      "id": 11,
+      "question": "What are the advantages of flux-cored arc welding?",
+      "expected_answerable": true
+    },
+    {
+      "id": 12,
+      "question": "What are weld defects and discontinuities?",
+      "expected_answerable": true
+    },
+    {
+      "id": 13,
+      "question": "What are rejectable flaws?",
+      "expected_answerable": true
+    },
+    {
+      "id": 14,
+      "question": "What qualifications should NDT personnel verifying a test specimen hold?",
+      "expected_answerable": true
+    },
+    {
+      "id": 15,
+      "question": "What documentation should accompany a completed test specimen?",
+      "expected_answerable": true
+    },
+    {
+      "id": 16,
+      "question": "Who invented the first industrial ultrasonic testing machine?",
+      "expected_answerable": false
+    },
+    {
+      "id": 17,
+      "question": "What is the current market price of an ultrasonic testing machine in India?",
+      "expected_answerable": false
+    },
+    {
+      "id": 18,
+      "question": "Who was the first person to walk on Mars?",
+      "expected_answerable": false
+    },
+    {
+      "id": 19,
+      "question": "What is the latest artificial intelligence model released by OpenAI?",
+      "expected_answerable": false
+    },
+    {
+      "id": 20,
+      "question": "What will be the global NDT industry market size in 2035?",
+      "expected_answerable": false
+    }
+  ]
+}
