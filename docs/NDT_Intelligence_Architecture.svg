@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1120" viewBox="0 0 1600 1120" role="img" aria-labelledby="title desc">
+<title id="title">NDT Intelligence system architecture</title>
+<desc id="desc">Architecture diagram showing PDF ingestion, extraction, chunking, sentence transformer embeddings, ChromaDB storage, semantic retrieval, Gemini answer generation, citation validation, LLM verification, and Streamlit frontend through FastAPI.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f7fbff"/><stop offset="1" stop-color="#eef2ff"/></linearGradient>
+  <linearGradient id="head" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#102a56"/><stop offset="1" stop-color="#174a7e"/></linearGradient>
+  <filter id="shadow" x="-15%" y="-15%" width="130%" height="140%"><feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#16345b" flood-opacity=".12"/></filter>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#334e75"/></marker>
+  <style>
+    .h1{font:700 42px Arial,sans-serif;fill:#fff}.sub{font:400 20px Arial,sans-serif;fill:#dcecff}
+    .section{font:700 25px Arial,sans-serif;fill:#142c50}.step{font:700 21px Arial,sans-serif;fill:#17365e}.body{font:400 17px Arial,sans-serif;fill:#314663}.small{font:400 15px Arial,sans-serif;fill:#425875}.tag{font:700 15px Arial,sans-serif;fill:#fff}
+    .box{stroke-width:2;rx:18;filter:url(#shadow)}.line{stroke:#334e75;stroke-width:4;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1600" height="1120" fill="url(#bg)"/>
+<rect x="35" y="28" width="1530" height="112" rx="24" fill="url(#head)"/>
+<text x="800" y="78" text-anchor="middle" class="h1">NDT Intelligence</text>
+<text x="800" y="111" text-anchor="middle" class="sub">Document Q&amp;A Assistant · Retrieval-Augmented Generation (RAG)</text>
+
+<text x="65" y="190" class="section">1. Document ingestion &amp; knowledge-base creation</text>
+<rect x="45" y="215" width="1510" height="285" rx="22" fill="#ffffff" stroke="#c6d8f3" stroke-width="2"/>
+<!-- ingestion boxes -->
+<rect class="box" x="75" y="260" width="245" height="175" fill="#e7f1ff" stroke="#83b5f2"/>
+<text x="197" y="302" text-anchor="middle" class="step">PDF document</text><text x="197" y="340" text-anchor="middle" class="body">Upload NDT PDF</text><text x="197" y="370" text-anchor="middle" class="small">/upload API</text><text x="197" y="405" text-anchor="middle" class="small">PyMuPDF input</text>
+<path class="line" d="M325 348 H365"/>
+<rect class="box" x="375" y="260" width="245" height="175" fill="#e7f1ff" stroke="#83b5f2"/>
+<text x="497" y="302" text-anchor="middle" class="step">Text extraction</text><text x="497" y="340" text-anchor="middle" class="body">PyMuPDF</text><text x="497" y="370" text-anchor="middle" class="small">Text per page</text><text x="497" y="405" text-anchor="middle" class="small">Filename + page metadata</text>
+<path class="line" d="M625 348 H665"/>
+<rect class="box" x="675" y="260" width="245" height="175" fill="#f0eaff" stroke="#b49af0"/>
+<text x="797" y="302" text-anchor="middle" class="step">Text chunking</text><text x="797" y="340" text-anchor="middle" class="body">Custom word-based</text><text x="797" y="370" text-anchor="middle" class="small">500 words per chunk</text><text x="797" y="405" text-anchor="middle" class="small">100-word overlap</text>
+<path class="line" d="M925 348 H965"/>
+<rect class="box" x="975" y="260" width="245" height="175" fill="#e4f7f1" stroke="#82cdb6"/>
+<text x="1097" y="302" text-anchor="middle" class="step">Embedding model</text><text x="1097" y="340" text-anchor="middle" class="body">Sentence Transformers</text><text x="1097" y="370" text-anchor="middle" class="small">all-MiniLM-L6-v2</text><text x="1097" y="405" text-anchor="middle" class="small">384-dimensional vectors</text>
+<path class="line" d="M1225 348 H1265"/>
+<rect class="box" x="1275" y="260" width="245" height="175" fill="#f0eaff" stroke="#b49af0"/>
+<text x="1397" y="302" text-anchor="middle" class="step">Vector database</text><text x="1397" y="340" text-anchor="middle" class="body">ChromaDB</text><text x="1397" y="370" text-anchor="middle" class="small">Persistent collection</text><text x="1397" y="405" text-anchor="middle" class="small">Text + vectors + metadata</text>
+
+<text x="65" y="565" class="section">2. Question-answering &amp; verification pipeline</text>
+<rect x="45" y="590" width="1510" height="360" rx="22" fill="#ffffff" stroke="#b9dfd0" stroke-width="2"/>
+<!-- first row -->
+<rect class="box" x="75" y="640" width="245" height="175" fill="#e7f1ff" stroke="#83b5f2"/>
+<text x="197" y="682" text-anchor="middle" class="step">User question</text><text x="197" y="720" text-anchor="middle" class="body">Streamlit chat</text><text x="197" y="750" text-anchor="middle" class="small">Question sent to</text><text x="197" y="780" text-anchor="middle" class="small">FastAPI /ask</text>
+<path class="line" d="M325 727 H365"/>
+<rect class="box" x="375" y="640" width="245" height="175" fill="#e4f7f1" stroke="#82cdb6"/>
+<text x="497" y="682" text-anchor="middle" class="step">Semantic retrieval</text><text x="497" y="720" text-anchor="middle" class="body">Embed question</text><text x="497" y="750" text-anchor="middle" class="small">ChromaDB top-5 search</text><text x="497" y="780" text-anchor="middle" class="small">Cosine distance filter</text>
+<path class="line" d="M625 727 H665"/>
+<rect class="box" x="675" y="640" width="245" height="175" fill="#fff1df" stroke="#e8bd83"/>
+<text x="797" y="682" text-anchor="middle" class="step">Answer generation</text><text x="797" y="720" text-anchor="middle" class="body">Google Gemini</text><text x="797" y="750" text-anchor="middle" class="small">Question + retrieved</text><text x="797" y="780" text-anchor="middle" class="small">passages + [S#] citations</text>
+<path class="line" d="M925 727 H965"/>
+<rect class="box" x="975" y="640" width="245" height="175" fill="#f0eaff" stroke="#b49af0"/>
+<text x="1097" y="682" text-anchor="middle" class="step">Citation validation</text><text x="1097" y="720" text-anchor="middle" class="body">Check citation IDs</text><text x="1097" y="750" text-anchor="middle" class="small">Check sentence-level</text><text x="1097" y="780" text-anchor="middle" class="small">citation coverage</text>
+<path class="line" d="M1225 727 H1265"/>
+<rect class="box" x="1275" y="640" width="245" height="175" fill="#e4f7f1" stroke="#82cdb6"/>
+<text x="1397" y="682" text-anchor="middle" class="step">LLM verification</text><text x="1397" y="720" text-anchor="middle" class="body">Second Gemini call</text><text x="1397" y="750" text-anchor="middle" class="small">Supported / Not fully</text><text x="1397" y="780" text-anchor="middle" class="small">supported assessment</text>
+<!-- result bar -->
+<path class="line" d="M1397 825 V860 H800 V880"/>
+<rect x="480" y="875" width="640" height="55" rx="16" fill="#dff5e9" stroke="#79c69b" stroke-width="2"/>
+<text x="800" y="910" text-anchor="middle" class="step">FastAPI response → Streamlit displays answer, sources &amp; status</text>
+
+<!-- connector from vector DB to retrieval -->
+<path d="M1397 435 V525 H497 V630" stroke="#6c7e9b" stroke-width="3" stroke-dasharray="9 8" fill="none" marker-end="url(#arrow)"/>
+<text x="950" y="515" text-anchor="middle" class="small">Stored chunks are searched for each question</text>
+
+<rect x="45" y="980" width="1510" height="105" rx="18" fill="#102a56"/>
+<text x="75" y="1018" class="tag">TECH STACK</text>
+<text x="75" y="1052" class="sub">Python · FastAPI · Streamlit · PyMuPDF · Sentence Transformers · all-MiniLM-L6-v2 · ChromaDB · Google Gemini</text>
+<text x="1520" y="1105" text-anchor="end" class="small">Retrieval threshold: 0.70 (application filter, not a calibrated confidence score)</text>
+</svg>

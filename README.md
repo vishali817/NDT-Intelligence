@@ -10,6 +10,12 @@ Users can upload PDF documents, ask questions in natural language, and receive a
 
 The project currently uses an IAEA guidebook titled *Guidebook for the Fabrication of Non-Destructive Testing (NDT) Test Specimens* (2001).
 
+## System Architecture
+
+![NDT Intelligence System Architecture](docs/NDT_Intelligence_Architecture.svg)
+
+The architecture illustrates the document ingestion pipeline, semantic retrieval, Gemini-powered answer generation, citation validation, and LLM-based answer verification.
+
 ## Key Features
 
 - **PDF Processing:** Extracts text and page information from PDF documents.
