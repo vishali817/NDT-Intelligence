@@ -16,6 +16,32 @@ The project currently uses an IAEA guidebook titled *Guidebook for the Fabricati
 
 The architecture illustrates the document ingestion pipeline, semantic retrieval, Gemini-powered answer generation, citation validation, and LLM-based answer verification.
 
+## Application Screenshots
+
+### 1. Application Interface
+
+The Streamlit interface provides an interactive chat experience with PDF upload functionality.
+
+![NDT Intelligence Application Interface](docs/screenshots/application-interface.png)
+
+### 2. Generated Answer with Source Citations
+
+The application generates document-grounded answers using retrieved passages and provides source citations.
+
+![Generated Answer](docs/screenshots/successful-answer.png)
+
+### 3. Citation Validation and Source Verification
+
+The system checks citation references and uses a second LLM call to assess whether the generated answer is supported by the retrieved document passages.
+
+![Verification and Source Passages](docs/screenshots/verification-sources.png)
+
+### 4. Handling Unsupported Questions
+
+When the uploaded document does not contain sufficient information, the application abstains instead of generating an unsupported answer.
+
+![Unsupported Question Handling](docs/screenshots/unsupported-question.png)
+
 ## Key Features
 
 - **PDF Processing:** Extracts text and page information from PDF documents.
